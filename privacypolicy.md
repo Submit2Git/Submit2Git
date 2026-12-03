@@ -27,4 +27,4 @@ If this policy changes, the updated version will be posted here.
 
 ## Contact
 
-Raise an issue at https://github.com/ChirjivSingh/Submit2Git
+Raise an issue at https://github.com/Submit2Git/Submit2Git
