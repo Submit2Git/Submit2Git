@@ -1,4 +1,4 @@
-# Privacy Policy for submit2git
+# Privacy Policy for Submit2Git
 
 **Last updated:** December 2, 2026
 
